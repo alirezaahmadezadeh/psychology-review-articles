@@ -1,2 +1,7 @@
 # psychology-review-articles
-Persian systematic review articles in psychology (preprints, not peer-reviewed)
+مقاله‌های مروری نظام‌مند در روان‌شناسی — علیرضا احمدی‌زاده، دانشجوی کارشناسی روان‌شناسی
+
+- ai-chatbots-student-anxiety-depression-review.pdf — اثربخشی چت‌بات‌های هوش مصنوعی در کاهش اضطراب و افسردگی دانشجویان: مرور نظام‌مند
+- social-media-adolescent-depression-review.pdf — رابطهٔ استفاده از شبکه‌های اجتماعی و افسردگی در نوجوانان: مرور نظام‌مند پژوهش‌های اخیر
+
+> پیش‌نویس (preprint)؛ هنوز داوری و در مجله چاپ نشده است. در نگارش از ابزار هوش مصنوعی کمک گرفته شده است.
